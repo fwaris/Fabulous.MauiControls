@@ -31,6 +31,7 @@ module PageB =
     let view model =
         ContentPage(
             Grid(coldefs = [ Star ], rowdefs = [ Star; Auto ]) {
+                System.Diagnostics.Debug.WriteLine("page b")
                 VStack() {
                     Label($"Initial count: {model.InitialCount}")
 

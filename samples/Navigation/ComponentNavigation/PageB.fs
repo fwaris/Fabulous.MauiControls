@@ -53,7 +53,7 @@ module PageB =
     let view nav appMsgDispatcher arg =
         Component("PageB") {
             let! model = Context.Mvu(program nav appMsgDispatcher, arg)
-
+            System.Diagnostics.Debug.WriteLine("page b")
             ContentPage(
                 Grid(coldefs = [ Star ], rowdefs = [ Star; Auto ]) {
                     VStack() {
